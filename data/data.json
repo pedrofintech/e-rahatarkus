@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-11-30",
   "accounts": [
     {
       "bank": "LHV",
       "product": "Tähtajaline hoius",
       "status": "confirmed",
       "consecutiveFailures": 0,
-      "checkedOn": "2026-11-23",
+      "checkedOn": "2026-11-30",
       "ratesEffectiveFrom": null,
       "scrapeMethod": "fetch",
       "tiers": [
@@ -39,7 +39,7 @@
       "product": "Tähtajaline hoius",
       "status": "confirmed",
       "consecutiveFailures": 0,
-      "checkedOn": "2026-11-23",
+      "checkedOn": "2026-11-30",
       "ratesEffectiveFrom": "2026-11-20",
       "scrapeMethod": "fetch",
       "tiers": [
@@ -73,18 +73,18 @@
       "product": "Tähtajaline hoius",
       "status": "confirmed",
       "consecutiveFailures": 0,
-      "checkedOn": "2026-11-23",
-      "ratesEffectiveFrom": "2026-09-22",
+      "checkedOn": "2026-11-30",
+      "ratesEffectiveFrom": "2026-11-27",
       "scrapeMethod": "fetch",
       "tiers": [
         { "months": 2,   "rateEur": 2.15, "fromMonths": 1 },
-        { "months": 5,   "rateEur": 2.40, "fromMonths": 3 },
-        { "months": 6,   "rateEur": 2.50 },
-        { "months": 11,  "rateEur": 2.50, "fromMonths": 7 },
-        { "months": 23,  "rateEur": 2.70, "fromMonths": 12 },
-        { "months": 47,  "rateEur": 2.80, "fromMonths": 24 },
-        { "months": 119, "rateEur": 2.80, "fromMonths": 48 },
-        { "months": 120, "rateEur": 2.80 }
+        { "months": 5,   "rateEur": 2.60, "fromMonths": 3 },
+        { "months": 6,   "rateEur": 3.00 },
+        { "months": 11,  "rateEur": 3.00, "fromMonths": 7 },
+        { "months": 23,  "rateEur": 3.30, "fromMonths": 12 },
+        { "months": 47,  "rateEur": 3.30, "fromMonths": 24 },
+        { "months": 119, "rateEur": 3.30, "fromMonths": 48 },
+        { "months": 120, "rateEur": 3.30 }
       ],
       "minDeposit": 500,
       "salaryRequired": false,
@@ -105,7 +105,7 @@
       "product": "Tähtajaline hoius",
       "status": "confirmed",
       "consecutiveFailures": 0,
-      "checkedOn": "2026-11-23",
+      "checkedOn": "2026-11-30",
       "ratesEffectiveFrom": "2026-11-07",
       "scrapeMethod": "fetch",
       "tiers": [
@@ -139,7 +139,7 @@
       "product": "Tähtajaline hoius",
       "status": "confirmed",
       "consecutiveFailures": 0,
-      "checkedOn": "2026-11-23",
+      "checkedOn": "2026-11-30",
       "ratesEffectiveFrom": null,
       "scrapeMethod": "playwright",
       "tiers": [
@@ -172,7 +172,7 @@
       "product": "Tähtajaline hoius",
       "status": "confirmed",
       "consecutiveFailures": 0,
-      "checkedOn": "2026-11-23",
+      "checkedOn": "2026-11-30",
       "ratesEffectiveFrom": "2026-11-19",
       "scrapeMethod": "playwright",
       "tiers": [
@@ -203,16 +203,16 @@
       "product": "Tähtajaline hoius",
       "status": "confirmed",
       "consecutiveFailures": 0,
-      "checkedOn": "2026-11-23",
+      "checkedOn": "2026-11-30",
       "ratesEffectiveFrom": null,
       "scrapeMethod": "fetch",
       "tiers": [
-        { "months": 1,  "rateEur": 2.00 },
-        { "months": 3,  "rateEur": 2.20 },
-        { "months": 6,  "rateEur": 2.40 },
-        { "months": 9,  "rateEur": 2.40 },
-        { "months": 12, "rateEur": 2.50 },
-        { "months": 24, "rateEur": 2.40 },
+        { "months": 1,  "rateEur": 2.10 },
+        { "months": 3,  "rateEur": 2.25 },
+        { "months": 6,  "rateEur": 2.50 },
+        { "months": 9,  "rateEur": 2.55 },
+        { "months": 12, "rateEur": 2.60 },
+        { "months": 24, "rateEur": 2.60 },
         { "months": 36, "rateEur": 2.00 }
       ],
       "minDeposit": 100,
@@ -267,7 +267,7 @@
       "product": "Tähtajaline hoius",
       "status": "confirmed",
       "consecutiveFailures": 0,
-      "checkedOn": "2026-11-23",
+      "checkedOn": "2026-11-30",
       "ratesEffectiveFrom": "2026-10-16",
       "scrapeMethod": "fetch",
       "tiers": [
