@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-01",
+  "lastUpdated": "2026-12-07",
   "accounts": [
     {
       "platform": "Trade Republic",
       "product": "Cash interest",
       "status": "confirmed",
       "consecutiveFailures": 0,
-      "checkedOn": "2026-12-01",
+      "checkedOn": "2026-12-07",
       "ratesEffectiveFrom": null,
       "scrapeMethod": "fetch",
       "rateEur": 2.5,
@@ -31,7 +31,7 @@
       "product": "Instant Savings",
       "status": "confirmed",
       "consecutiveFailures": 0,
-      "checkedOn": "2026-12-01",
+      "checkedOn": "2026-12-07",
       "ratesEffectiveFrom": "2025-06-11",
       "scrapeMethod": "fetch",
       "rateEur": 0.3,
@@ -109,7 +109,7 @@
       "product": "Easy Savings",
       "status": "confirmed",
       "consecutiveFailures": 0,
-      "checkedOn": "2026-12-01",
+      "checkedOn": "2026-12-07",
       "ratesEffectiveFrom": null,
       "scrapeMethod": "fetch",
       "rateEur": 1.51,
