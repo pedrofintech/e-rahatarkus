@@ -62,7 +62,7 @@ Custody above 100 000 € includes VAT (`assumptions.VAT`, 24%).
 Luminor's figures are for Luminor Investor (the only route for non-private-banking clients). The
 formulas take the cheaper of its two plans (Standard 0,20%, min 3 € / 2 $; Valik 0,08%, min 10 € / 10 $),
 and custody is 0,01% a month + VAT with no minimum.
-Revolut's Standard plan has 1 free trade a month (then 0,25%, min 1 €), so a one-off purchase costs 0 €.
+Revolut's Standard plan has no free trades: 1 € per order (selected ETFs in an investment plan are commission-free).
 
 ## Deploying a code change
 

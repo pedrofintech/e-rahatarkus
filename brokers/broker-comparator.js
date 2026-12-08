@@ -155,10 +155,10 @@
       plan: function(m){ return {v:0, s:'ETF-ide plaanid ilma vahendustasuta'}; },
       custody: function(p){ return {v:0}; }
     },
-    /* Revolut Standard: 1 tehing kuus tasuta, seejärel 0,25% (min 1€). Stsenaarium eeldab, et ost on kuu ainus tehing. */
+    /* Revolut Standard: tasuta tehinguid ei ole, 1€ orderi kohta. */
     'revolut': {
-      etf: function(a){ return {v:0, s:'Standard plaanis 1 tehing kuus tasuta, seejärel 0,25% (min 1€)'}; },
-      us: function(a){ var fx=Math.max(0,a-1000)*0.01; return {v:fx, s:'1 tehing kuus tasuta. Valuutavahetus tasuta kuni 1000€ kuus (üle selle 1%), tööpäevadel'}; },
+      etf: function(a){ return {v:1, s:'1€ orderi kohta (Standard plaan)'}; },
+      us: function(a){ var fx=Math.max(0,a-1000)*0.01; return {v:1+fx, s:'1€ orderi kohta. Valuutavahetus tasuta kuni 1000€ kuus (üle selle 1%), tööpäevadel'}; },
       plan: function(m){ return {v:0, s:'Valitud ETF-ide plaanid ilma vahendustasuta'}; },
       custody: function(p){ return {v:0}; }
     },

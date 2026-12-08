@@ -1,10 +1,10 @@
 {
- "verified": "28.09.-13.10.2026",
- "lastUpdated": "2026-10-13",
+ "verified": "08.12.2026",
+ "lastUpdated": "2026-12-08",
  "assumptions": {"USD_EUR": 0.85, "ETF_PRICE": 100, "US_PRICE_USD": 200, "VAT": 0.24},
  "pairs": {"trading212|xtb": "xtb-vs-trading-212", "revolut|traderepublic": "trade-republic-vs-revolut"},
  "brokers": [
-  {"id": "lhv", "name": "LHV", "short": "LHV", "color": "#000000", "type": "Eesti pank", "verified": "10.10.2026",
+  {"id": "lhv", "name": "LHV", "short": "LHV", "color": "#000000", "type": "Eesti pank", "verified": "08.12.2026",
    "logo": "https://www.google.com/s2/favicons?domain=lhv.ee&sz=128",
    "cta": {"href": "https://www.lhv.ee/et/vaartpaberikonto", "plain": true},
    "risk": "Investeerimisega kaasneb kaotuse risk.",
@@ -27,7 +27,7 @@
     "plans": {"v": "Jah", "s": "Kasvukonto püsimakse ja mikroinvesteerimine kaardimaksetelt"},
     "bonds": {"v": "Jah", "s": "6€ + 0,2%, minimaalne summa 50 000€ (v.a Nasdaq Balti võlakirjad). Eesti riigivõlakirjad 0,1% (min 1€)"}
    }},
-  {"id": "swedbank", "name": "Swedbank", "short": "Sw", "color": "#FF5F00", "type": "Eesti pank", "verified": "10.10.2026",
+  {"id": "swedbank", "name": "Swedbank", "short": "Sw", "color": "#FF5F00", "type": "Eesti pank", "verified": "08.12.2026",
    "logo": "data:image/webp;base64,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",
    "cta": {"href": "https://www.swedbank.ee/private/investor/portfolio/newAccount?language=EST", "plain": true},
    "risk": "Investeerimisega kaasneb kaotuse risk.",
@@ -50,7 +50,7 @@
     "plans": {"v": "Fondides", "s": "Regulaarne märkimine on Swedbanki fondides tasuta. Mikroinvesteerimine suunab kaardimaksete ümardused Roburi fondi"},
     "bonds": {"v": "Jah", "s": "Eesti võlakirjad internetipangas 0,2% (min 3€)"}
    }},
-  {"id": "seb", "name": "SEB", "short": "SEB", "color": "#60CD18", "type": "Eesti pank", "verified": "10.10.2026",
+  {"id": "seb", "name": "SEB", "short": "SEB", "color": "#60CD18", "type": "Eesti pank", "verified": "08.12.2026",
    "logo": "https://www.google.com/s2/favicons?domain=seb.ee&sz=128",
    "cta": {"href": "https://www.seb.ee/eraklient/kogumine-ja-investeerimine/investeerimine", "plain": true},
    "risk": "Investeerimisega kaasneb kaotuse risk.",
@@ -73,7 +73,7 @@
     "plans": {"v": "Jah", "s": "Mikroinvesteerimine kord kuus, tehingutasu 0,5%"},
     "bonds": {"v": "Jah", "s": "Balti võlakirjad 0,1% (min 1€)"}
    }},
-  {"id": "luminor", "name": "Luminor", "short": "LU", "color": "#481335", "type": "Eesti pank", "verified": "13.10.2026",
+  {"id": "luminor", "name": "Luminor", "short": "LU", "color": "#481335", "type": "Eesti pank", "verified": "08.12.2026",
    "logo": "https://www.google.com/s2/favicons?domain=luminor.ee&sz=128",
    "cta": {"href": "https://luminor.ee/era/investor", "plain": true},
    "risk": "Investeerimisega kaasneb kaotuse risk.",
@@ -96,7 +96,7 @@
     "plans": {"v": "Ei", "s": "Orderi tüübid on turu-, limiit- ja stopporder, korduvat ostu ei ole"},
     "bonds": {"v": "Jah", "s": "0,20% (min 15€)"}
    }},
-  {"id": "lightyear", "name": "Lightyear", "short": "LY", "color": "#1B1B1B", "type": "Maakler", "verified": "10.10.2026",
+  {"id": "lightyear", "name": "Lightyear", "short": "LY", "color": "#1B1B1B", "type": "Maakler", "verified": "08.12.2026",
    "logo": "data:image/webp;base64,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", "logoBare": true,
    "cta": {"href": "https://www.e-rahatarkus.ee/kulasta/lightyear"},
    "risk": "Investeerimisega kaasnevad riskid. Tootlus ei ole garanteeritud.",
@@ -121,7 +121,7 @@
     "plans": {"v": "Jah", "s": "Plaanid ja korduvad orderid"},
     "bonds": {"v": "Jah", "s": "Eurodes võlakirjad 1€ orderi kohta"}
    }},
-  {"id": "ibkr", "name": "Interactive Brokers", "short": "IB", "color": "#D81222", "type": "Maakler", "hasPlan": true, "verified": "02.10.2026",
+  {"id": "ibkr", "name": "Interactive Brokers", "short": "IB", "color": "#D81222", "type": "Maakler", "hasPlan": true, "verified": "08.12.2026",
    "cta": {"href": "https://www.interactivebrokers.ie/mkt/?src=iitww1&url=%2Fen%2Fwhyib%2Foverview.php"},
    "risk": "Investeerimisega kaasneb kaotuse risk.",
    "review": "https://www.e-rahatarkus.ee/artiklid/interactive-brokers-eesti-ulevaade",
@@ -136,7 +136,7 @@
     "custodyTxt": {"v": "0€"},
     "inact": {"v": "0€"},
     "transfer": {"v": "0€", "s": "Tavaline FOP-ülekanne. Vastuvõttev maakler võib tasu võtta"},
-    "interest": {"v": "1,273%", "s": "Üle 10 000€ saldolt (võrdlusmäär miinus 0,5 pp). Proportsionaalne, kui konto on alla 100 000$"},
+    "interest": {"v": "2,122%", "s": "Üle 10 000€ saldolt (võrdlusmäär miinus 0,5 pp). Proportsionaalne, kui konto on alla 100 000$"},
     "entity": {"v": "Interactive Brokers Ireland Ltd"},
     "regulator": {"v": "Iirimaa keskpank"},
     "protInv": {"v": "Kuni 20 000€", "s": "Iirimaa investorikaitse skeem (90%)"},
@@ -146,7 +146,7 @@
     "plans": {"v": "Jah", "s": "Korduvad investeeringud"},
     "bonds": {"v": "Jah"}
    }},
-  {"id": "trading212", "name": "Trading 212", "short": "212", "color": "#0B78FF", "type": "Maakler", "verified": "02.10.2026",
+  {"id": "trading212", "name": "Trading 212", "short": "212", "color": "#0B78FF", "type": "Maakler", "verified": "08.12.2026",
    "cta": {"href": "https://www.trading212.com/join/IITW"},
    "risk": "Sponsitud link. Investeerides on sinu kapital riskis. Kehtivad tingimused.",
    "review": "https://www.e-rahatarkus.ee/artiklid/kas-trading-212-on-turvaline",
@@ -170,11 +170,11 @@
     "plans": {"v": "Jah", "s": "Pies ja AutoInvest"},
     "bonds": {"v": "Ei"}
    }},
-  {"id": "xtb", "name": "XTB", "short": "XTB", "color": "#E30613", "type": "Maakler", "verified": "02.10.2026",
+  {"id": "xtb", "name": "XTB", "short": "XTB", "color": "#E30613", "type": "Maakler", "verified": "08.12.2026",
    "cta": {"href": "https://link-pso.xtb.com/pso/Pm3xJ"},
    "risk": "76-83% jaeinvestorite CFD-kontodest kaotab raha.",
    "review": "https://www.e-rahatarkus.ee/artiklid/xtb-ulevaade",
-   "src": "https://www.xtb.com/en/files/1-fees-and-commissions-table-en-branches_14.03.2026-v_final-_tracked.pdf",
+   "src": "https://www.xtb.com/en/files/fees-and-commissions-table-29062026.pdf",
    "t": {
     "etfFee": {"v": "0%", "s": "Kuni 100 000€ kuukäibe juures. Üle selle 0,2% (min 10€)"},
     "usFee": {"v": "0%", "s": "Kuni 100 000€ kuukäibe juures"},
@@ -193,11 +193,11 @@
     "plans": {"v": "Jah", "s": "Investeerimisplaanid"},
     "bonds": {"v": "Ei", "c": true}
    }},
-  {"id": "traderepublic", "name": "Trade Republic", "short": "TR", "color": "#000000", "type": "Pank", "verified": "02.10.2026",
+  {"id": "traderepublic", "name": "Trade Republic", "short": "TR", "color": "#000000", "type": "Pank", "verified": "08.12.2026",
    "cta": {"href": "https://traderepublicbank.sjv.io/c/2822659/2134424/23226?productName=BROKERAGE&countryCode=IE", "fallback": "https://traderepublic.com/en", "probe": "https://traderepublicbank.sjv.io/"},
    "risk": "Investeerimisega kaasneb kaotuse risk.",
    "review": "https://www.e-rahatarkus.ee/artiklid/kas-trade-republic-on-turvaline",
-   "src": "https://traderepublic.com/en-de/interest",
+   "src": "https://traderepublic.com/en-ee/pricing",
    "t": {
     "etfFee": {"v": "1€", "s": "Säästuplaanides 0€"},
     "usFee": {"v": "1€", "s": "USA aktsiatega kaubeldakse eurodes"},
@@ -216,15 +216,15 @@
     "plans": {"v": "Jah", "s": "Tasuta säästuplaanid"},
     "bonds": {"v": "Jah"}
    }},
-  {"id": "revolut", "name": "Revolut", "short": "R", "color": "#191C1F", "type": "Digipank", "verified": "02.10.2026",
+  {"id": "revolut", "name": "Revolut", "short": "R", "color": "#191C1F", "type": "Digipank", "verified": "08.12.2026",
    "cta": {"href": "https://www.e-rahatarkus.ee/kulasta/revolut"},
    "risk": "Investeerimisega kaasneb kaotuse risk.",
    "review": "https://www.e-rahatarkus.ee/artiklid/revolut-ulevaade",
    "src": "https://help.revolut.com/en-IE/help/wealth/stocks/trading-stocks/trading-fees/what-fees-will-i-be-charged-for-my-trading/",
    "offer": {"t": "Tervitusboonus uutele klientidele", "a": "https://www.e-rahatarkus.ee/artiklid/revolut-tervitusboonus"},
    "t": {
-    "etfFee": {"v": "0,25% (min 1€)", "s": "Standard plaanis 1 tehing kuus tasuta, seejärel 0,25% (min 1€)"},
-    "usFee": {"v": "0,25% (min 1€)", "s": "Sama vahendustasu nagu ETF-idel. Standard plaanis 1 tehing kuus tasuta"},
+    "etfFee": {"v": "1€", "s": "Orderi kohta. Standard plaanis tasuta tehinguid ei ole"},
+    "usFee": {"v": "1€", "s": "Orderi kohta. Sama vahendustasu nagu ETF-idel"},
     "baltic": {"v": "Ei", "c": true},
     "fx": {"v": "Tasuta kuni 1000€ kuus", "s": "Standard plaanis üle selle 1% (mõnes riigis 0,5%) ja nädalavahetusel 1%"},
     "custodyTxt": {"v": "0€"},
@@ -240,7 +240,7 @@
     "plans": {"v": "Jah", "s": "Valitud ETF-ides tasuta"},
     "bonds": {"v": "Jah"}
    }},
-  {"id": "degiro", "name": "DEGIRO", "short": "DG", "color": "#00A6E0", "type": "Maakler", "verified": "02.10.2026",
+  {"id": "degiro", "name": "DEGIRO", "short": "DG", "color": "#00A6E0", "type": "Maakler", "verified": "08.12.2026",
    "cta": {"href": "https://www.degiro.com/?tap_a=56340-8d2ff5&tap_s=636409-a2bfc8"},
    "risk": "Investeerimisega kaasneb kaotuse risk.",
    "src": "https://www.degiro.ie/fees",
@@ -262,7 +262,7 @@
     "plans": {"v": "Ei", "s": "Iga ost tehakse käsitsi"},
     "bonds": {"v": "Jah"}
    }},
-  {"id": "etoro", "name": "eToro", "short": "eT", "color": "#13C636", "type": "Maakler", "verified": "22.10.2026",
+  {"id": "etoro", "name": "eToro", "short": "eT", "color": "#13C636", "type": "Maakler", "verified": "08.12.2026",
    "cta": {"href": "https://med.etoro.com/aw.aspx?A=96559&Task=Click&TargetURL=https%3A%2F%2Fgo.etoro.com%2Fen%2Fdeposit%2Ftiered-bonus&SubAffiliateID=HelpMeChoose"},
    "risk": "55% jaeinvestorite kontodest kaotab selle teenusepakkujaga CFD-dega kaubeldes raha.",
    "review": "https://www.e-rahatarkus.ee/artiklid/etoro-eesti-ulevaade",
@@ -286,7 +286,7 @@
     "plans": {"v": "Jah", "s": "Korduvad investeeringud, min 25$ kuus"},
     "bonds": {"v": "Ei"}
    }},
-  {"id": "freedom24", "name": "Freedom24", "short": "F24", "color": "#2DA84F", "type": "Maakler", "verified": "02.10.2026",
+  {"id": "freedom24", "name": "Freedom24", "short": "F24", "color": "#2DA84F", "type": "Maakler", "verified": "08.12.2026",
    "cta": {"href": "https://lp.freedom24.com/en/begin?utm_source=3025&utm_medium=affiliates&utm_campaign=mc_inaff_1106&utm_term=3025&s_id=GAds"},
    "risk": "Investeerimisega kaasneb kaotuse risk.",
    "review": "https://www.e-rahatarkus.ee/artiklid/freedom24-ulevaade",
@@ -310,7 +310,7 @@
     "plans": {"v": "Jah", "s": "0% vahendustasu ainult korduva ETF-plaani sees"},
     "bonds": {"v": "Jah"}
    }},
-  {"id": "saxo", "name": "Saxo", "short": "SX", "color": "#1F2A44", "type": "Pank", "verified": "02.10.2026",
+  {"id": "saxo", "name": "Saxo", "short": "SX", "color": "#1F2A44", "type": "Pank", "verified": "08.12.2026",
    "logo": "https://www.home.saxo/-/media/meta/beinvested-2023/apple-touch-icon.png",
    "cta": {"href": "https://www.home.saxo/", "plain": true},
    "risk": "Investeerimisega kaasneb kaotuse risk.",
@@ -333,7 +333,7 @@
     "plans": {"v": "Ei", "s": "AutoInvest ainult Taanis"},
     "bonds": {"v": "Jah"}
    }},
-  {"id": "bitpanda", "name": "Bitpanda", "short": "BP", "color": "#2FA87E", "type": "Investeerimisäpp", "verified": "02.10.2026",
+  {"id": "bitpanda", "name": "Bitpanda", "short": "BP", "color": "#2FA87E", "type": "Investeerimisäpp", "verified": "08.12.2026",
    "logo": "https://www.google.com/s2/favicons?domain=bitpanda.com&sz=128",
    "cta": {"href": "https://www.bitpanda.com/en", "plain": true},
    "risk": "Investeerimisega kaasneb kaotuse risk.",
