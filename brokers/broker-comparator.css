@@ -99,8 +99,7 @@
 #rt-bc .cc-lab small{display:block;font-weight:400;font-size:12px;line-height:16px;color:var(--g500);margin-top:2px}
 #rt-bc .cc-cell{padding:14px;border-left:1px solid var(--g200);font-size:14px;line-height:20px;min-width:0;overflow-wrap:break-word}
 #rt-bc .cc-v{font-weight:600;color:var(--g900)}
-#rt-bc .cc-v.is-big{font-family:var(--f-head);font-weight:400;font-size:20px;line-height:26px;letter-spacing:-.006em}
-#rt-bc .cc-extra{font-family:var(--f-body);font-size:12.5px;font-weight:500;color:var(--g500);letter-spacing:-.01em;white-space:nowrap}
+#rt-bc .cc-extra{font-size:12.5px;font-weight:500;color:var(--g500);letter-spacing:-.01em;white-space:nowrap}
 #rt-bc .cc-s{display:block;font-size:12px;line-height:17px;color:var(--g500);margin-top:3px}
 #rt-bc .cc-tag{display:inline-block;margin-top:6px;margin-right:4px;padding:1px 8px;border-radius:999px;font-size:11.5px;font-weight:500;line-height:16px}
 #rt-bc .cc-tag.is-best{background:var(--ok50);color:var(--ok700);border:1px solid var(--ok200)}
@@ -175,7 +174,6 @@
  #rt-bc .cc-head{position:static}
  #rt-bc .cc-hcell:nth-child(2){border-left:0}
  #rt-bc .cc-hname b{font-size:14px}
- #rt-bc .cc-v.is-big{font-size:18px;line-height:24px}
  #rt-bc .cc-extra{display:block;white-space:normal}
 }
 @media (prefers-reduced-motion:reduce){#rt-bc *{transition:none!important}}

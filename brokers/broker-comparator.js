@@ -75,55 +75,55 @@
      from "Odavaim" (use it when part of the cost is not published), c: true to show "Kinnitamata"}. */
   var CALC = {
     /* LHV hinnakiri: Euroopa ja USA aktsiad internetis 0,14% (min 5€). Kasvukonto: ost 0,5%, alla 26 tasuta.
-       Välisväärtpaberite hoiutasu 0€ kuni 100 000€, üle selle osalt 0,01% kuus + KM. */
+       Välisväärtpaberite hoiutasu 0 € kuni 100 000 €, üle selle osalt 0,01% kuus + KM. */
     'lhv': {
       etf: function(a){ var vp=Math.max(5,a*0.0014), kk=a*0.005;
-          return kk<vp ? {v:kk, s:'Kasvukontol 0,5% ostult, alla 26-aastastele tasuta'} : {v:vp, s:'Väärtpaberikontol 0,14% (min 5€)'}; },
-      us: function(a){ return {v:Math.max(5,a*0.0014), s:'0,14% (min 5€). Valuuta vahetatakse panga kursiga', extra:FX}; },
+          return kk<vp ? {v:kk, s:'Kasvukontol 0,5% ostult, alla 26-aastastele tasuta'} : {v:vp, s:'Väärtpaberikontol 0,14% (min 5 €)'}; },
+      us: function(a){ return {v:Math.max(5,a*0.0014), s:'0,14% (min 5 €). Valuuta vahetatakse panga kursiga', extra:FX}; },
       plan: function(m){ var vp=Math.max(5,m*0.0014), kk=m*0.005;
-          return kk<vp ? {v:12*kk, s:'Kasvukonto püsimakse: 0,5% ostult, alla 26-aastastele tasuta'} : {v:12*vp, s:'12 ostu väärtpaberikontol, 0,14% (min 5€)'}; },
-      custody: function(p){ return {v:Math.max(0,p-100000)*0.0001*12*(1+VAT), s:'0€ kuni 100 000€. Üle selle 0,01% kuus + KM'}; }
+          return kk<vp ? {v:12*kk, s:'Kasvukonto püsimakse: 0,5% ostult, alla 26-aastastele tasuta'} : {v:12*vp, s:'12 ostu väärtpaberikontol, 0,14% (min 5 €)'}; },
+      custody: function(p){ return {v:Math.max(0,p-100000)*0.0001*12*(1+VAT), s:'0 € kuni 100 000 €. Üle selle 0,01% kuus + KM'}; }
     },
     /* Swedbank hinnakiri: välisaktsiad ja ETF-id internetipangas 0,14% (min 3,90€).
-       Hoiutasu 0€ kuni 100 000€, üle selle osalt 0,008% kuus (max 8€) + KM. */
+       Hoiutasu 0 € kuni 100 000 €, üle selle osalt 0,008% kuus (max 8 €) + KM. */
     'swedbank': {
-      etf: function(a){ return {v:Math.max(3.9,a*0.0014), s:'Internetipangas 0,14% (min 3,90€)'}; },
-      us: function(a){ return {v:Math.max(3.9,a*0.0014), s:'0,14% (min 3,90€). Valuuta vahetatakse panga kursiga', extra:FX}; },
-      plan: function(m){ return {v:12*Math.max(3.9,m*0.0014), s:'ETF-ide püsiostu ei ole: 12 käsitsi ostu (min 3,90€). Swedbanki fondides on regulaarne märkimine tasuta'}; },
-      custody: function(p){ return {v:Math.min(8,Math.max(0,p-100000)*0.00008)*12*(1+VAT), s:'0€ kuni 100 000€. Üle selle 0,008% kuus (max 8€) + KM. Ainult fondide ja ETF-ide puhul KM-i ei lisandu'}; }
+      etf: function(a){ return {v:Math.max(3.9,a*0.0014), s:'Internetipangas 0,14% (min 3,90 €)'}; },
+      us: function(a){ return {v:Math.max(3.9,a*0.0014), s:'0,14% (min 3,90 €). Valuuta vahetatakse panga kursiga', extra:FX}; },
+      plan: function(m){ return {v:12*Math.max(3.9,m*0.0014), s:'ETF-ide püsiostu ei ole: 12 käsitsi ostu (min 3,90 €). Swedbanki fondides on regulaarne märkimine tasuta'}; },
+      custody: function(p){ return {v:Math.min(8,Math.max(0,p-100000)*0.00008)*12*(1+VAT), s:'0 € kuni 100 000 €. Üle selle 0,008% kuus (max 8 €) + KM. Ainult fondide ja ETF-ide puhul KM-i ei lisandu'}; }
     },
     /* SEB hinnakiri: Euroopa aktsiad 0,14% (min 5€), USA 0,14% (min 5€, vähemalt 0,015$ aktsia kohta).
-       Mikroinvesteerimine: 13 ETF-i, 0,5% ilma miinimumtasuta, ühekordselt või kord kuus. Hoiutasu eraisikule 0€. */
+       Mikroinvesteerimine: 13 ETF-i, 0,5% ilma miinimumtasuta, ühekordselt või kord kuus. Hoiutasu eraisikule 0 €. */
     'seb': {
       etf: function(a){ var vp=Math.max(5,a*0.0014), mi=a*0.005;
-          return mi<vp ? {v:mi, s:'Mikroinvesteerimises 0,5% ilma miinimumtasuta (13 ETF-i valikust)'} : {v:vp, s:'Internetipangas 0,14% (min 5€)'}; },
-      us: function(a){ var sh=Math.ceil(a/USD_EUR/US_PRICE_USD); return {v:Math.max(5,a*0.0014,0.015*sh*USD_EUR), s:'0,14% (min 5€). Valuuta vahetatakse panga kursiga', extra:FX}; },
+          return mi<vp ? {v:mi, s:'Mikroinvesteerimises 0,5% ilma miinimumtasuta (13 ETF-i valikust)'} : {v:vp, s:'Internetipangas 0,14% (min 5 €)'}; },
+      us: function(a){ var sh=Math.ceil(a/USD_EUR/US_PRICE_USD); return {v:Math.max(5,a*0.0014,0.015*sh*USD_EUR), s:'0,14% (min 5 €). Valuuta vahetatakse panga kursiga', extra:FX}; },
       plan: function(m){ var vp=Math.max(5,m*0.0014), mi=m*0.005;
-          return mi<vp ? {v:12*mi, s:'Mikroinvesteerimine kord kuus: 0,5% ilma miinimumtasuta'} : {v:12*vp, s:'12 ostu internetipangas, 0,14% (min 5€)'}; },
+          return mi<vp ? {v:12*mi, s:'Mikroinvesteerimine kord kuus: 0,5% ilma miinimumtasuta'} : {v:12*vp, s:'12 ostu internetipangas, 0,14% (min 5 €)'}; },
       custody: function(p){ return {v:0, s:'Eraisikule tasuta'}; }
     },
     /* Luminor hinnakiri (01.10.2026), Luminor Investor: Euroopa börsid Standardpakett 0,20% (min 3€), Valikpakett 0,08% (min 10€);
        USA börsid Standardpakett 0,20% (min 2$), Valikpakett 0,08% (min 10$). Hoiutasu 0,01% kuus + KM, aktsiatel ja ETF-idel miinimumita. */
     'luminor': {
       etf: function(a){ var st=Math.max(3,a*0.002), va=Math.max(10,a*0.0008);
-          return va<st ? {v:va, s:'Luminor Investoris Valikpaketiga 0,08% (min 10€)'} : {v:st, s:'Luminor Investoris Standardpaketiga 0,20% (min 3€)'}; },
+          return va<st ? {v:va, s:'Luminor Investoris Valikpaketiga 0,08% (min 10 €)'} : {v:st, s:'Luminor Investoris Standardpaketiga 0,20% (min 3 €)'}; },
       us: function(a){ var st=Math.max(2*USD_EUR,a*0.002), va=Math.max(10*USD_EUR,a*0.0008);
           return va<st ? {v:va, s:'Valikpaketiga 0,08% (min 10$). Valuutavahetuse marginaali hinnakiri ei avalda', extra:FX} : {v:st, s:'Standardpaketiga 0,20% (min 2$). Valuutavahetuse marginaali hinnakiri ei avalda', extra:FX}; },
       plan: function(m){ var st=Math.max(3,m*0.002), va=Math.max(10,m*0.0008);
-          return va<st ? {v:12*va, s:'Püsiostu ei ole: 12 käsitsi ostu Valikpaketiga, 0,08% (min 10€)'} : {v:12*st, s:'Püsiostu ei ole: 12 käsitsi ostu Standardpaketiga, 0,20% (min 3€)'}; },
+          return va<st ? {v:12*va, s:'Püsiostu ei ole: 12 käsitsi ostu Valikpaketiga, 0,08% (min 10 €)'} : {v:12*st, s:'Püsiostu ei ole: 12 käsitsi ostu Standardpaketiga, 0,20% (min 3 €)'}; },
       custody: function(p){ return {v:p*0.0001*12*(1+VAT), s:'0,01% kuus + KM, miinimumtasu ei ole'}; }
     },
     'bitpanda': {
-      etf: function(a){ return {v:1, s:'1€ orderi kohta. Lisanduda võib hinnavahe'}; },
-      us: function(a){ return {v:1, s:'1€ orderi kohta. Kaubeldakse eurodes, valuutatasu ei ole avaldatud'}; },
-      plan: function(m){ return {v:0, s:'Paljudes ETF-ides praeguse kampaania ajal tasuta (muidu 1€ orderi kohta)'}; },
+      etf: function(a){ return {v:1, s:'1 € orderi kohta. Lisanduda võib hinnavahe'}; },
+      us: function(a){ return {v:1, s:'1 € orderi kohta. Kaubeldakse eurodes, valuutatasu ei ole avaldatud'}; },
+      plan: function(m){ return {v:0, s:'Paljudes ETF-ides praeguse kampaania ajal tasuta (muidu 1 € orderi kohta)'}; },
       custody: function(p){ return {v:0}; }
     },
     'degiro': {
-      etf: function(a){ return {v:1, s:'ETF Core Selection Tradegate\'is: 0€ vahendustasu + 1€ käsitlustasu'}; },
-      us: function(a){ return {v:2+a*0.0025, s:'1€ + 1€ käsitlustasu + 0,25% AutoFX'}; },
-      plan: function(m){ return {v:12, s:'12 orderit ETF Core Selectionis, igaüks 1€'}; },
-      custody: function(p){ return {v:2.5, s:'Üks välisbörs. 0€, kui hoiad ainult ETF Core Selectioni fonde'}; }
+      etf: function(a){ return {v:1, s:'ETF Core Selection Tradegate\'is: 0 € vahendustasu + 1 € käsitlustasu'}; },
+      us: function(a){ return {v:2+a*0.0025, s:'1 € + 1 € käsitlustasu + 0,25% AutoFX'}; },
+      plan: function(m){ return {v:12, s:'12 orderit ETF Core Selectionis, igaüks 1 €'}; },
+      custody: function(p){ return {v:2.5, s:'Üks välisbörs. 0 €, kui hoiad ainult ETF Core Selectioni fonde'}; }
     },
     'etoro': {
       etf: function(a){ return {v:0, s:'ETF-idel vahendustasu ei ole, eurokonto'}; },
@@ -132,21 +132,21 @@
       custody: function(p){ return {v:0}; }
     },
     'freedom24': {
-      etf: function(a){ var u=Math.ceil(a/ETF_PRICE); return {v:2+0.02*u, s:'Smart plaan: 2€ orderi kohta + 0,02€ aktsia kohta'}; },
+      etf: function(a){ var u=Math.ceil(a/ETF_PRICE); return {v:2+0.02*u, s:'Smart plaan: 2 € orderi kohta + 0,02 € aktsia kohta'}; },
       us: function(a){ var sh=Math.ceil(a/USD_EUR/US_PRICE_USD); return {v:(2+0.02*sh)*USD_EUR, s:'Smart plaan: 2$ + 0,02$ aktsia kohta. Valuutatasu ei ole avaldatud', extra:FX}; },
       plan: function(m){ return {v:0, s:'0% ainult korduva ETF-i investeerimisplaani sees'}; },
       custody: function(p){ return {v:0}; }
     },
     'ibkr': {
       etf: function(a,plan){
-          if(plan==='tiered'){ return {v:ibXetra(a), s:'Tiered Xetras: 0,05% (min 1,25€, max 29€) + kliiringu- ja regulatiivsed tasud'}; }
-          return {v:Math.max(3,a*0.0005), s:'Fixed Xetras: 0,05% (min 3€), tasud sees'}; },
+          if(plan==='tiered'){ return {v:ibXetra(a), s:'Tiered Xetras: 0,05% (min 1,25 €, max 29 €) + kliiringu- ja regulatiivsed tasud'}; }
+          return {v:Math.max(3,a*0.0005), s:'Fixed Xetras: 0,05% (min 3 €), tasud sees'}; },
       us: function(a,plan){ var sh=Math.ceil(a/USD_EUR/US_PRICE_USD);
           if(plan==='tiered'){ var com=Math.max(0.35,0.0035*sh); return {v:(com+0.003*sh+0.0002*sh+0.000003*sh+0.000735*com)*USD_EUR+a*0.0003, s:'Tiered: 0,0035$/aktsia (min 0,35$) + börsi-, kliiringu- ja regulatiivsed tasud (turuorder) + 0,03% valuutavahetus'}; }
           return {v:Math.max(1,0.005*sh)*USD_EUR+a*0.0003, s:'Fixed: 0,005$/aktsia (min 1$) + 0,03% valuutavahetus'}; },
       plan: function(m,plan){
           if(plan==='tiered'){ return {v:12*ibXetra(m), s:'12 orderit Xetras koos kliiringu- ja regulatiivsete tasudega'}; }
-          return {v:12*Math.max(3,m*0.0005), s:'12 orderit, igaüks vähemalt 3€'}; },
+          return {v:12*Math.max(3,m*0.0005), s:'12 orderit, igaüks vähemalt 3 €'}; },
       custody: function(p){ return {v:0}; }
     },
     'lightyear': {
@@ -157,20 +157,20 @@
     },
     /* Revolut Standard: tasuta tehinguid ei ole, 1€ orderi kohta. */
     'revolut': {
-      etf: function(a){ return {v:1, s:'1€ orderi kohta (Standard plaan)'}; },
-      us: function(a){ var fx=Math.max(0,a-1000)*0.01; return {v:1+fx, s:'1€ orderi kohta. Valuutavahetus tasuta kuni 1000€ kuus (üle selle 1%), tööpäevadel'}; },
+      etf: function(a){ return {v:1, s:'1 € orderi kohta (Standard plaan)'}; },
+      us: function(a){ var fx=Math.max(0,a-1000)*0.01; return {v:1+fx, s:'1 € orderi kohta. Valuutavahetus tasuta kuni 1 000 € kuus (üle selle 1%), tööpäevadel'}; },
       plan: function(m){ return {v:0, s:'Valitud ETF-ide plaanid ilma vahendustasuta'}; },
       custody: function(p){ return {v:0}; }
     },
     'saxo': {
-      etf: function(a){ return {v:Math.max(2,a*0.0008), s:'Classic tase Euronextis: 0,08% (min 2€)'}; },
+      etf: function(a){ return {v:Math.max(2,a*0.0008), s:'Classic tase Euronextis: 0,08% (min 2 €)'}; },
       us: function(a){ var usd=a/USD_EUR; return {v:Math.max(1,usd*0.0008)*USD_EUR+a*0.0025, s:'Classic tase: 0,08% (min 1$) + 0,25% valuutavahetus'}; },
-      plan: function(m){ return {v:12*Math.max(2,m*0.0008), s:'Säästuplaane ei ole: 12 käsitsi orderit (min 2€)'}; },
+      plan: function(m){ return {v:12*Math.max(2,m*0.0008), s:'Säästuplaane ei ole: 12 käsitsi orderit (min 2 €)'}; },
       custody: function(p){ return {v:p*0.0015*1.25, s:'0,15% aastas + Taani KM 25% (Classic tase)'}; }
     },
     'traderepublic': {
-      etf: function(a){ return {v:1, s:'1€ orderi kohta'}; },
-      us: function(a){ return {v:1, s:'1€ orderi kohta. USA aktsiatega kaubeldakse eurodes'}; },
+      etf: function(a){ return {v:1, s:'1 € orderi kohta'}; },
+      us: function(a){ return {v:1, s:'1 € orderi kohta. USA aktsiatega kaubeldakse eurodes'}; },
       plan: function(m){ return {v:0, s:'Tasuta säästuplaanid'}; },
       custody: function(p){ return {v:0}; }
     },
@@ -181,10 +181,10 @@
       custody: function(p){ return {v:0}; }
     },
     'xtb': {
-      etf: function(a){ return {v:a<=100000?0:Math.max(10,(a-100000)*0.002), s:'0% kuni 100 000€ kuukäibe juures'}; },
+      etf: function(a){ return {v:a<=100000?0:Math.max(10,(a-100000)*0.002), s:'0% kuni 100 000 € kuukäibe juures'}; },
       us: function(a){ return {v:a*0.005, s:'0% vahendustasu + 0,5% valuutavahetus'}; },
       plan: function(m){ return {v:0, s:'Investeerimisplaanid ilma vahendustasuta'}; },
-      custody: function(p){ return {v:Math.max(0,p-250000)*0.0002, s:'0€ kuni 250 000€ (üle selle 0,02% aastas)'}; }
+      custody: function(p){ return {v:Math.max(0,p-250000)*0.0002, s:'0 € kuni 250 000 € (üle selle 0,02% aastas)'}; }
     }
   };
 
@@ -302,15 +302,15 @@
     function maxSel(){ return isMobile()?2:3; }
     function byId(id){ for(var i=0;i<B.length;i++){ if(B[i].id===id) return B[i]; } return null; }
 
-    /* ---------- Number format: 1 000 and 3,90€ ----------
+    /* ---------- Number format: 1 000 and 3,90 € ----------
        Thousands grouped from 1 000 up (the et-EE locale leaves 4-digit numbers ungrouped) with a
-       non-breaking space, so a number never splits across lines. The € sign sits right after the number. */
+       non-breaking space, so a number never splits across lines. The € sign follows after a non-breaking space. */
     var NBSP=String.fromCharCode(160);
     function group(s){ return s.replace(/\B(?=(\d{3})+(?!\d))/g,NBSP); }
     function fmtInt(n){ return group(String(Math.round(n))); }
-    function fmtEurInt(n){ return fmtInt(n)+'€'; }
+    function fmtEurInt(n){ return fmtInt(n)+NBSP+'€'; }
     function fmtEur(n){ var c=Math.round(n*100), neg=c<0; c=Math.abs(c);
-      return (neg?'-':'')+group(String(Math.floor(c/100)))+','+('0'+(c%100)).slice(-2)+'€'; }
+      return (neg?'-':'')+group(String(Math.floor(c/100)))+','+('0'+(c%100)).slice(-2)+NBSP+'€'; }
     /* Accepts 1 000, 1000,50 and 1.000 so a reader can type either way. */
     function parseNum(v){
       var t=String(v).replace(/[\s€]/g,'');
@@ -320,7 +320,8 @@
       else if(ld>-1 && !/\.\d{1,2}$/.test(t)){ t = t.replace(/\./g,''); }
       var n=parseFloat(t); return isFinite(n)&&n>0?n:0;
     }
-    function esc(s){ return String(s).replace(/[&<>"]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+    /* Texts from the JSON and CALC are written with plain spaces ("100 000 €"): keep each number on one line */
+    function esc(s){ return String(s).replace(/(\d) (?=\d{3}(?!\d))/g,'$1'+NBSP).replace(/(\d) €/g,'$1'+NBSP+'€').replace(/[&<>"]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
 
     /* ---------- Render ---------- */
     function ico(p){ return '<svg class="cc-sec-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>'; }
@@ -573,7 +574,7 @@
       var a=function(href,txt){ return '<a href="'+href+'" target="_blank" rel="noopener">'+txt+'</a>'; };
       var has=function(ids){ return sel.some(function(b){ return ids.indexOf(b.id)>-1; }); };
       return ''+
-        '<p><b>Kuidas me kulud arvutame:</b> iga stsenaarium kasutab odavaimat viisi, mida pakkuja selle toote jaoks pakub, koos vahendustasu, fikseeritud tasude ja valuutavahetuse kuluga. Dollaritasud arvestame kursiga 1$ = '+String(USD_EUR).replace('.',',')+'€. Tükitasude puhul eeldame, et ETF-i osak maksab '+ETF_PRICE+'€ ja USA aktsia '+US_PRICE_USD+'$. Turu hinnavahet (spread), ETF-i enda kulusid (TER) ega makse ei ole arvestatud. Välismaakleritel võivad tasud elukohariigiti erineda: tabel näitab pakkumist enamikule ELi klientidele.</p>'+
+        '<p><b>Kuidas me kulud arvutame:</b> iga stsenaarium kasutab odavaimat viisi, mida pakkuja selle toote jaoks pakub, koos vahendustasu, fikseeritud tasude ja valuutavahetuse kuluga. Dollaritasud arvestame kursiga 1$ = '+String(USD_EUR).replace('.',',')+NBSP+'€. Tükitasude puhul eeldame, et ETF-i osak maksab '+ETF_PRICE+NBSP+'€ ja USA aktsia '+US_PRICE_USD+'$. Turu hinnavahet (spread), ETF-i enda kulusid (TER) ega makse ei ole arvestatud. Välismaakleritel võivad tasud elukohariigiti erineda: tabel näitab pakkumist enamikule ELi klientidele.</p>'+
         (has(['lhv','swedbank','seb','luminor'])?'<p><b>Eesti pangad:</b> LHV, Swedbank, SEB ja Luminor ei avalda hinnakirjas aktsiatehingute valuutavahetuse marginaali. Seepärast on nende USA aktsiate kulul märge „+ valuutavahetus” ja neid ei arvestata „Odavaim” märgi juures. Väikeste ETF-i ostude puhul on odavaim viis LHV Kasvukonto või SEB mikroinvesteerimine (0,5% ilma miinimumtasuta). Pankade hoiutasudele lisandub käibemaks '+Math.round(VAT*100)+'%.</p>':'')+
         (has(['luminor'])?'<p><b>Luminor:</b> tasud kehtivad Luminor Investori platvormil, mille kasutamiseks on vaja Luminori arvelduskontot. Arvutus kasutab odavamat kahest hinnapaketist: Standardpakett kehtib vaikimisi, Valikpaketi saad avaldusega ja paketti saab vahetada kord nelja kuu jooksul.</p>':'')+
         '<p><b>Investeerimiskonto:</b> „Jah” tähendab, et pakkuja avab sulle investeerimiskonto. „Võimalik” tähendab, et konto võib vastata Maksu- ja Tolliameti tingimustele, kui ostad finantsvara ainult selle konto rahaga ja deklareerid konto tuludeklaratsiooni tabelis 6.5. Loe '+a(EMTA,'Maksu- ja Tolliameti juhendit')+' ja meie artiklit '+a(SITE+'/artiklid/investeerimiskonto-deklareerimine','investeerimiskonto deklareerimisest')+'.</p>'+
