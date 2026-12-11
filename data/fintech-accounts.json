@@ -23,6 +23,9 @@
       "reviewNote": "SISEMINE (lehel ei kuvata). Kontrollitud 01.12.2026: rateEur 2,5% on käsitsi pandud. Alus: traderepublic.com/en-es/interest (Hispaania leht) ütleb, et pärast uue kliendi pakkumist kehtib EKP määr, hetkel 2,50%. Eesti lehe nähtavas tekstis seda lauset ei leitud (KKK vastuseid ei avatud). Kontrolli uuesti pärast iga EKP intressiotsust ja enne 01.03.2027, soovi korral küsi kinnitust partnerkontaktilt. Kontrolli ka promo tingimusi.",
       "promo": {
         "text": "Uutele klientidele 4% kuni 20 000 € (kuni 01.03.2027)",
+        "rate": 4,
+        "maxEur": 20000,
+        "until": "2027-03-01",
         "tip": "Kehtib, kui avad uue konto meie lingi kaudu. Investeerimine on seotud riskiga. See sisu on ettevõtte Trade Republic Bank GmbH reklaamteade."
       }
     },
