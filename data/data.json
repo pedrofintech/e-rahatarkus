@@ -72,7 +72,7 @@
       "bank": "Bigbank",
       "product": "Tähtajaline hoius",
       "status": "confirmed",
-      "consecutiveFailures": 0,
+      "consecutiveFailures": 1,
       "checkedOn": "2026-12-14",
       "ratesEffectiveFrom": "2026-11-27",
       "scrapeMethod": "fetch",
