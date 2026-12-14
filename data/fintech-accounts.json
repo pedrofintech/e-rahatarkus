@@ -66,7 +66,7 @@
       "product": "Instant Access Savings",
       "status": "confirmed",
       "consecutiveFailures": 0,
-      "checkedOn": "2026-12-01",
+      "checkedOn": "2026-12-14",
       "ratesEffectiveFrom": null,
       "scrapeMethod": "playwright",
       "scrapeLocalOnly": true,
