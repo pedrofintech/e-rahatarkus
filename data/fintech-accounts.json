@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-16",
   "accounts": [
     {
       "platform": "Trade Republic",
@@ -112,12 +112,12 @@
       "product": "Easy Savings",
       "status": "confirmed",
       "consecutiveFailures": 0,
-      "checkedOn": "2026-12-14",
-      "ratesEffectiveFrom": null,
+      "checkedOn": "2026-12-16",
+      "ratesEffectiveFrom": "2027-01-01",
       "scrapeMethod": "fetch",
-      "rateEur": 1.51,
+      "rateEur": 1.26,
       "rateAutoUpdate": false,
-      "rateNote": "1,51% baasmäär kehtib kogu jäägile - see on määr, mida enamik hoiustajaid tegelikult saab. Lisaks pakutakse kuni 3,01% boonusmäära, aga see rakendub ainult isikliku künnise ületavale summale; künnis arvutatakse iga poole aasta tagant panga enda reeglite järgi ja bunq ei avalda seda ette. Baasmäär pole bunq turunduslehel üldse kirjas, allikas on bunq abikeskuse artikkel - turunduslehelt loetav 3,01% näitaks siin eksitavalt kõrget „kõigile kättesaadavat” määra.",
+      "rateNote": "Alates 01.01.2027 on baasmäär 1,26% (kuni 31.12.2026 1,61% esimeselt 10 000 eurolt ja 1,51% ülejäänud summalt) - see on määr, mida enamik hoiustajaid tegelikult saab. Lisaks pakutakse kuni 3,11% boonusmäära, aga see rakendub ainult isikliku künnise ületavale summale; künnis arvutatakse iga poole aasta tagant panga enda reeglite järgi ja bunq ei avalda seda ette. Uus klient saab boonusmäära kogu jäägile kuni esimese ümberarvutuseni. Allikas on bunqi 16.12.2026 teade partneritele. bunq.com/savings näitab riikide kõrgeimat boonusmäära (praegu 3,52% Hispaanias), mitte Eesti oma.",
       "protectionScheme": "Tagatisfondi kaitse (Holland, kuni 100 000 €)",
       "guaranteeCountry": "NL",
       "taxNote": "Tulumaksu ei peeta kinni - pead intressitulu ise deklareerima.",
